@@ -112,7 +112,9 @@ Built with scalability in mind, the platform uses Next.js for high-performance s
 
 ---
 
-## Video Demonstration **(N/A)**
+## Video Demonstration 
+
+* **Video Link:** https://drive.google.com/file/d/1m2dNcY37kB5gCEnEcjhJyD0_a39fpURt/view
 
 ---
 
